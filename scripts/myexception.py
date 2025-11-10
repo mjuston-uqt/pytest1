@@ -1,0 +1,2 @@
+class MyExceptionError(Exception):
+    pass
