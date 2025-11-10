@@ -1,4 +1,4 @@
-from .myexception import MyExceptionError
+from myexception import MyExceptionError
 
 
 class MyClass:
